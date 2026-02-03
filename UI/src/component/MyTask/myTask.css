@@ -1,0 +1,28 @@
+.task-container {
+    align-items: center;
+    justify-items: center;
+}
+
+.task-title {
+    color: #00b894;
+    font-size: 28px;
+    text-align: center;
+    padding: 20px;
+}
+
+.task-card {
+    min-width: 650px;
+}
+
+.task-card h6 {
+    color: rgb(84, 84, 84);
+    font-weight: 600;
+}
+
+.taskbtn {
+    margin: 0 6px;
+}
+
+.badge {
+    color: rgba(0, 0, 0, 0.63);
+}

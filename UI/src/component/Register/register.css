@@ -1,0 +1,69 @@
+.register-wrapper{
+    min-height:80vh;
+    background:#f5f7fa;
+    background-image:url(../../../public/assets/img/background/bg-ui.jpg);
+    background-size:cover;
+}
+
+.register-card{
+    width:100%;
+    max-width:520px;
+    background-image:url(../../../public/assets/img/background/page-bg.webp);
+    padding:35px;
+    border-radius:20px;   /* 🔲 square look */
+    transition:all 0.4s ease;
+}
+
+.register-card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 20px 40px rgba(0,0,0,0.25);
+}
+
+.register-card h2{
+    font-size:30px;
+    font-weight:600;
+    color:#333;
+}
+
+.register-card:hover h2{
+    color:#00b894;
+}
+
+.form-control{
+    height:45px;
+    border-radius:50px;
+    transition:0.3s;
+}
+
+.form-control:focus{
+    border-color:#00e0a4;
+    box-shadow:0 0 8px rgba(0,224,164,0.3);
+}
+
+.register-btn{
+    border-radius:50px;
+    background:linear-gradient(90deg,#00e0a4,#00b894);
+    border:none;
+    transition:0.3s;
+}
+
+.register-btn:hover{
+    background:linear-gradient(90deg,#00b894,#00e0a4);
+}
+
+.switch-text{
+    font-size:14px;
+    color:#555;
+}
+
+.switch-text span{
+    color:#00b894;
+    cursor:pointer;
+    font-weight:600;
+}
+
+@media(max-width:576px){
+    .register-card{
+        padding:25px;
+    }
+}

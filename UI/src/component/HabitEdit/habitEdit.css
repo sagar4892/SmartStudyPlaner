@@ -1,0 +1,120 @@
+.edhabit-wrapper {
+    min-height: calc(100vh - 80px);
+    padding: 40px 15px;
+    background-image: url(../../../public/assets/img/background/bg-ui.jpg);
+    background-size: cover;
+}
+
+/* Card */
+.edhabit-card {
+    width: 100%;
+    max-width: 380px;
+    background-image: url(../../../public/assets/img/background/page-bg.webp);
+    border-radius: 18px;
+    padding: 25px 22px 28px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* Header */
+.edhabit-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 18px;
+}
+
+.edhabit-header h2 {
+    font-size: 22px;
+    font-weight: 700;
+    margin: 0;
+    color: #2c2c2c;
+}
+
+/* Edit button */
+.edhabit-header .edit-btn {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    border: none;
+    background: #00c9a7;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.edhabit-header .edit-btn:hover {
+    background: #00b298;
+}
+
+/* Labels */
+.edhabit-label {
+    width: 40%;
+    min-width: 180px;
+    text-align: start;
+    font-size: 14px;
+    font-weight: 600;
+    padding:  0 10px;
+    color: #333;
+    display: block;
+}
+
+/* Inputs */
+.edhabit-card .form-control,
+.edhabit-card select {
+    height: 42px;
+    border-radius: 22px;
+    border: 1px solid #dcdcdc;
+    padding: 6px 14px;
+    font-size: 14px;
+    background-color: #f1f3f5;
+    transition: 0.3s;
+}
+
+.edhabit-card .form-control:focus,
+.edhabit-card select:focus {
+    border-color: #00c9a7;
+    box-shadow: none;
+    background-color: #fff;
+}
+
+/* Range slider */
+.edhabit-card .form-control-range {
+    width: 100%;
+    margin-top: 6px;
+}
+
+/* Focus value */
+.focus-value {
+    font-weight: 700;
+    color: #00a98f;
+}
+
+/* ===============================
+   DISABLED STATE (IMPORTANT)
+   =============================== */
+
+.edhabit-card .form-control:disabled,
+.edhabit-card select:disabled,
+.edhabit-card .form-control-range:disabled {
+    opacity: 0.55;
+    background-color: #e9ecef;
+    cursor: not-allowed;
+}
+
+/* ===============================
+   SUBMIT BUTTON
+   =============================== */
+
+.edhabit-card .btn-success {
+    width: 100%;
+    border-radius: 22px;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 10px;
+}
+
+/* Remove Bootstrap btn-block side effect */
+.edhabit-card .btn-block {
+    display: block;
+}

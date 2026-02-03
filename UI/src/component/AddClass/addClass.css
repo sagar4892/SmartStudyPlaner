@@ -1,0 +1,87 @@
+/* Container */
+.class-wrapper { 
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f5f7fa;
+    background-image: url(../../../public/assets/img/background/bg-ui.jpg);
+    background-size: cover;
+}
+
+/* Card */
+.class-card {
+    width: 100%;
+    max-width: 500px;
+    background-image: url(../../../public/assets/img/background/page-bg.webp);
+    border-radius: 20px;
+    padding: 30px;
+    transition: all 0.4s ease;
+}
+
+.class-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 2px 2px 25px rgb(228, 210, 111);
+}
+
+/* Card Title */
+.class-card h2 {
+    color: #424242;
+    padding: 25px 0;
+    font-weight: 600;
+    font-size: 30px;
+}
+
+.class-card:hover h2 {
+    color: #00b894;
+}
+
+/* Form Inputs */
+.form-group {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.form-control {
+    border-radius: 50px;
+    height: 45px;
+    border: 1px solid #ccc;
+    padding: 0 20px;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: #00e0a4;
+    box-shadow: 0 0 8px rgba(0,224,164,0.3);
+    background: #63f4ce;
+    color: rgb(52, 52, 52);
+}
+
+/* Button */
+.class-btn {
+    width: 100%;
+    border-radius: 50px;
+    background: linear-gradient(90deg, #00e0a4, #00b894);
+    border: none;
+    padding: 12px;
+    font-size: 1rem;
+    color: #fff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.class-btn:hover {
+    background: linear-gradient(90deg, #00b894, #00e0a4);
+}
+
+/* Responsive */
+@media(max-width: 576px) {
+    .class-card {
+        padding: 20px;
+    }
+
+    .class-card h2 {
+        font-size: 24px;
+    }
+}

@@ -1,0 +1,11 @@
+.username {
+    font-size: 20px;
+    font-weight: 700;
+    padding: 10px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    color: #0e4a28;
+}
+
+.tplinks:hover {
+    cursor: pointer;
+}

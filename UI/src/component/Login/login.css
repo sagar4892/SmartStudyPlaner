@@ -1,0 +1,96 @@
+.login-wrapper {
+    min-height: 80vh;
+    background: #f5f7fa;
+    background-image: url(../../../public/assets/img/background/bg-ui.jpg);
+    background-size:cover;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 500px;
+    background-image: url(../../../public/assets/img/background/page-bg.webp);
+    border-radius: 20px;
+    padding:30px;
+    transition: all 0.4s ease;
+}
+.login-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 2px 2px 25px rgb(228, 210, 111);
+}
+
+.login-card h2 {
+    color: #424242;
+    padding: 25px;
+    font-weight: 600;
+    font-size: 30px;
+}
+
+.login-card:hover h2 {
+    color: #00b894;
+}
+
+.form-group {
+    position: relative;
+}
+
+.form-control {
+    border-radius: 50px;
+    height: 45px;
+    border: 1px solid #ccc;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: #00e0a4;
+    box-shadow: 0 0 8px rgba(0,224,164,0.3);
+    background: #63f4ce;
+    color: rgb(52, 52, 52);
+}
+
+.position-relative {
+    position: relative;
+}
+
+/* Button */
+.login-btn {
+    border-radius: 50px;
+    background: linear-gradient(90deg, #00e0a4, #00b894);
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.login-btn:hover {
+    background: linear-gradient(90deg, #00b894, #00e0a4);
+}
+
+
+/* Forgot Password */
+.fpwd {
+    font-size: 0.9rem;
+    color: #777;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.fpwd:hover {
+    color: red;
+}
+
+/* Switch Text */
+.switch-text {
+    font-size: 14px;
+    color: #5c5858;
+}
+
+.switch-text span {
+    color: #363737;
+    cursor: pointer;
+}
+
+/* Responsive */
+@media(max-width: 576px) {
+    .login-card {
+        padding: 20px;
+    }
+}

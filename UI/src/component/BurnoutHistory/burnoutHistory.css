@@ -1,0 +1,65 @@
+/* Section spacing */
+.hh-content {
+    min-height: 74vh;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    background-image: url(../../../public/assets/img/background/banner.jpg);
+}
+
+/* Card Styling */
+.card {
+    border-bottom-left-radius: 1rem;
+    border-bottom-right-radius: 1rem;
+    background-image: url(../../../public/assets/img/background/page-bg.webp);
+}
+
+.card-header {
+    font-size: 1.4rem;
+    letter-spacing: 0.5px;
+}
+
+/* Card body */
+.card-body {
+    padding: 1.5rem;
+    border-radius: 1rem;
+}
+
+/* Table Styling */
+.custom-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    color: rgb(53, 52, 52);
+}
+
+.custom-table thead th {
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-weight: 600;
+}
+
+.custom-table tbody tr:hover {
+    background-color: #81afda;
+    transition: 0.3s;
+}
+
+/* Responsive Table */
+.table-responsive {
+    overflow-x: auto;
+}
+
+/* No data row */
+.custom-table tbody tr td.text-muted {
+    font-style: italic;
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+    .custom-table thead {
+        font-size: 0.85rem;
+    }
+    .custom-table tbody td {
+        font-size: 0.8rem;
+        padding: 0.4rem;
+    }
+}

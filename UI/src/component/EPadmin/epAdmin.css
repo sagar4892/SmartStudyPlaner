@@ -1,0 +1,143 @@
+/* Wrapper */
+.ep-wrapper {
+    width: 100%;
+    min-height: 90vh;
+    background: #f5f7fa;
+    background-image: url(../../../public/assets/img/background/bg-ui.jpg);
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Card */
+.ep-card {
+    width: 100%;
+    max-width: 520px;
+    background-image: url(../../../public/assets/img/background/page-bg.webp);
+    border-radius: 20px;
+    padding: 30px;
+    transition: all 0.4s ease;
+}
+
+.ep-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 2px 2px 25px rgb(228, 210, 111);
+}
+
+/* Header */
+.ep-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.ep-header h2 {
+    font-size: 28px;
+    font-weight: 600;
+    color: #424242;
+}
+
+.ep-card:hover .ep-header h2 {
+    color: #00b894;
+}
+
+/* Edit Button */
+.edit-btn {
+    border-radius: 50%;
+    width: 42px;
+    height: 42px;
+    background: linear-gradient(90deg, #00e0a4, #00b894);
+    border: none;
+    color: #fff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.edit-btn:hover {
+    transform: rotate(10deg);
+}
+
+/* Form */
+.form-group {
+    position: relative;
+}
+
+.form-control {
+    border-radius: 50px;
+    height: 45px;
+    border: 1px solid #ccc;
+    padding: 0 18px;
+    transition: all 0.3s ease;
+}
+
+textarea.form-control {
+    border-radius: 16px;
+    height: auto;
+    padding: 12px 18px;
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: #00e0a4;
+    box-shadow: 0 0 8px rgba(0,224,164,0.3);
+    background: #63f4ce;
+    color: #333;
+}
+
+/* Gender */
+.gender-group {
+    display: flex;
+    gap: 20px;
+    padding-left: 10px;
+    font-weight: 500;
+}
+
+/* Button */
+.btn-success {
+    border-radius: 50px;
+    background: linear-gradient(90deg, #00e0a4, #00b894);
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn-success:hover {
+    background: linear-gradient(90deg, #00b894, #00e0a4);
+}
+
+/* Disabled form fields opacity */
+.ep-card .form-control:disabled,
+.ep-card textarea:disabled,
+.ep-card select:disabled {
+    opacity: 0.6;
+    background-color: #f5f5f5;
+    cursor: not-allowed;
+}
+
+/* Disabled radio buttons */
+.ep-card input[type="radio"]:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Radio label bhi thoda fade ho */
+.ep-card .gender-group label {
+    transition: opacity 0.3s ease;
+}
+
+.ep-card .gender-group input[type="radio"]:disabled + span,
+.ep-card .gender-group input[type="radio"]:disabled {
+    opacity: 0.6;
+}
+
+/* Responsive */
+@media(max-width: 576px) {
+    .ep-card {
+        padding: 20px;
+    }
+
+    .ep-header h2 {
+        font-size: 22px;
+    }
+}

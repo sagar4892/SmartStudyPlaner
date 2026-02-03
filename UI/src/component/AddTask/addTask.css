@@ -1,0 +1,150 @@
+/* Wrapper */
+.task-wrapper {
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f5f7fa;
+    background-image: url(../../../public/assets/img/background/bg-ui.jpg);
+    background-size: cover;
+}
+
+/* Card */
+.task-card {
+    width: 100%;
+    max-width: 780px;
+    background-image: url(../../../public/assets/img/background/page-bg.webp);
+    border-radius: 20px;
+    padding: 30px;
+    transition: all 0.4s ease;
+}
+
+.task-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 2px 2px 25px rgb(228, 210, 111);
+}
+
+/* Title */
+.task-card h2 {
+    text-align: center;
+    color: #424242;
+    padding-bottom: 30px;
+    font-weight: 600;
+    font-size: 28px;
+}
+
+.task-card:hover h2 {
+    color: #00b894;
+}
+
+/* Form */
+.form-group {
+    margin-bottom: 28px;
+    text-align: center;
+}
+
+.form-group label {
+  color: #343434;
+  margin-bottom: 0px;
+}
+
+.form-control {
+    width: 100%;
+    border-radius: 50px;
+    height: 45px;
+    padding: 0 20px;
+    border: 1px solid #ccc;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: #00e0a4;
+    box-shadow: 0 0 8px rgba(0,224,164,0.3);
+    background: #63f4ce;
+    color: #343434;
+}
+
+/* Add Task Button */
+.task-btn {
+    width: 100%;
+    border-radius: 50px;
+    background: linear-gradient(90deg, #00e0a4, #00b894);
+    border: none;
+    padding: 12px;
+    font-size: 1rem;
+    color: #fff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.task-btn:hover {
+    background: linear-gradient(90deg, #00b894, #00e0a4);
+}
+
+/* Task List */
+.task-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 20px;
+    border: 1px solid #ccc;
+    border-radius: 15px;
+    margin-top: 5px;
+    background: rgba(255,255,255,0.9);
+    font-size: 14px;
+}
+
+.task-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.status-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+    .task-card {
+        padding: 20px;
+    }
+
+    .task-card h2 {
+        font-size: 24px;
+    }
+}
+
+/* HABIT TRACKER UI */
+.habit-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+.habit-modal {
+  width: 100%;
+  max-width: 700px;
+  animation: scaleIn 0.3s ease;
+}
+
+@keyframes scaleIn {
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}

@@ -1,0 +1,102 @@
+/* Wrapper */
+.burnout-wrapper {
+    min-height: calc(100vh - 235px);
+    padding: 40px 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(../../../public/assets/img/background/bg-ui.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+/* Card */
+.burnout-card {
+    width: 100%;
+    max-width: 400px;
+    background-image: url(../../../public/assets/img/background/page-bg.webp);
+    border-radius: 18px;
+    padding: 25px 22px 28px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+    text-align: center;
+}
+
+/* Header */
+.burnout-card h3 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+/* Level Display */
+.burnout-card h1 {
+    font-size: 48px;
+    font-weight: 800;
+}
+
+/* Score Text */
+.burnout-card p {
+    font-size: 16px;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+/* Progress Bar */
+.burnout-card .progress {
+    height: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: #e9ecef;
+}
+
+.burnout-card .progress-bar {
+    font-weight: 600;
+    transition: width 0.5s ease;
+}
+
+/* Alert Messages */
+.burnout-card .alert {
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 10px 15px;
+    margin-top: 15px;
+}
+
+/* Spinner (loading state) */
+.burnout-spinner {
+    min-height: 50vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ===============================
+   Responsive adjustments
+   =============================== */
+@media (max-width: 576px) {
+    .burnout-card {
+        padding: 20px 15px 22px;
+    }
+
+    .burnout-card h3 {
+        font-size: 20px;
+    }
+
+    .burnout-card h1 {
+        font-size: 36px;
+    }
+
+    .burnout-card p {
+        font-size: 14px;
+    }
+
+    .burnout-card .progress {
+        height: 16px;
+    }
+
+    .burnout-card .alert {
+        font-size: 13px;
+        padding: 8px 12px;
+    }
+}

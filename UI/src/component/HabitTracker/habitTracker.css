@@ -1,0 +1,101 @@
+.habit-wrapper {
+  /* min-height: 100vh; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Card – SAME size & feel */
+.habit-card {
+  width: 100%;
+  max-width: 600px;
+  background: transparent;
+  background-image: url(../../../public/assets/img/background/page-bg.webp);
+  border-radius: 20px;
+  padding: 30px;
+  position: relative;
+  transition: all 0.4s ease;
+}
+
+.habit-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 2px 2px 15px rgb(228, 210, 111);
+}
+
+/* Close Button */
+.habit-close {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 28px;
+  cursor: pointer;
+  color: #999;
+}
+
+.habit-close:hover {
+  color: #e74c3c;
+}
+
+/* Title – EXACT like habit */
+.habit-card h2 {
+  text-align: center;
+  color: #424242;
+  padding-bottom: 20px;
+  font-weight: 600;
+  font-size: 28px;
+  padding: 25px;
+}
+
+.habit-card:hover h2 {
+  color: #00b894;
+}
+
+/* Form */
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-control {
+  width: 100%;
+  border-radius: 50px;
+  height: 45px;
+  padding: 0 20px;
+  border: 1px solid #ccc;
+  transition: all 0.3s ease;
+}
+
+.form-control:focus {
+  outline: none;
+  border-color: #00e0a4;
+  box-shadow: 0 0 8px rgba(0,224,164,0.3);
+  background: #63f4ce;
+  color: #343434;
+}
+
+/* Button – SAME CTA */
+.habit-btn {
+  width: 100%;
+  border-radius: 50px;
+  background: linear-gradient(90deg, #00e0a4, #00b894);
+  border: none;
+  padding: 12px;
+  font-size: 1rem;
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.habit-btn:hover {
+  background: linear-gradient(90deg, #00b894, #00e0a4);
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+  .habit-card {
+    padding: 20px;
+  }
+
+  .habit-card h2 {
+    font-size: 24px;
+  }
+}

@@ -1,0 +1,15 @@
+#section_2 {
+    background-image: url(../../../public/assets/img/background/banner.jpg);
+}
+
+.section_1 {
+    background: #defad2;
+    border-radius: 20px;
+}
+
+.habit-analytics-title {
+    color: #00b894;
+    font-size: 26px;
+    text-align: center;
+    padding: 20px;
+}

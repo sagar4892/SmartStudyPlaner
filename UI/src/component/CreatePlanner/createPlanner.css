@@ -1,0 +1,115 @@
+/* Wrapper */
+.planner-wrapper {
+    min-height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f5f7fa;
+    background-image: url(../../../public/assets/img/background/bg-ui.jpg);
+    background-size: cover;
+}
+
+/* Card */
+.planner-card {
+    width: 100%;
+    max-width: 600px;
+    background-image: url(../../../public/assets/img/background/page-bg.webp);
+    border-radius: 20px;
+    padding: 30px;
+    transition: all 0.4s ease;
+}
+
+.planner-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 2px 2px 25px rgb(228, 210, 111);
+}
+
+/* Title */
+.planner-card h2 {
+    text-align: center;
+    color: #424242;
+    padding-bottom: 20px;
+    font-weight: 600;
+    font-size: 28px;
+    padding: 25px;
+}
+
+.planner-card:hover h2 {
+    color: #00b894;
+}
+
+/* Form */
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-control {
+    width: 100%;
+    border-radius: 50px;
+    height: 45px;
+    padding: 0 20px;
+    border: 1px solid #ccc;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: #00e0a4;
+    box-shadow: 0 0 8px rgba(0,224,164,0.3);
+    background: #63f4ce;
+    color: #343434;
+}
+
+/* Topic List */
+.topic-list {
+    display: flex;
+    flex-wrap:wrap;
+    max-height: 200px;
+    gap: 20px;
+    overflow-y: auto;
+    border: 2px solid #ccc;
+    border-radius: 12px;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.checkbox {
+    margin-bottom: 0px;
+}
+
+.checkbox label {
+    padding: 0 5px;
+}
+
+.checkbox label span {
+    color: #616161;
+    font-size: 0.9rem;
+}
+
+/* Button */
+.planner-btn {
+    width: 100%;
+    border-radius: 50px;
+    background: linear-gradient(90deg, #00e0a4, #00b894);
+    border: none;
+    padding: 12px;
+    font-size: 1rem;
+    color: #fff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.planner-btn:hover {
+    background: linear-gradient(90deg, #00b894, #00e0a4);
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+    .planner-card {
+        padding: 20px;
+    }
+
+    .planner-card h2 {
+        font-size: 24px;
+    }
+}
